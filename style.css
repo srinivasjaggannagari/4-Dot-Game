@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #1f1c2c, #928dab); /* Purple Gradient */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 50px;
+  text-align: center;
+  color: #39ff14; /* Neon Green */
+  text-shadow: 0 0 10px #39ff14, 0 0 20px #00ff99;
+  background-color: #0d0d0d; /* Dark Grey */
+  padding: 20px 0;
+  letter-spacing: 2px;
+  border-bottom: 2px solid #39ff14;
+  margin-right: 69px;
+}
+
+h2 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 36px;
+  color: #ff1493; /* Deep Pink */
+  text-shadow: 2px 2px 0px #000, 4px 4px 0px #00ffff;
+  text-align: center;
+  margin-right: 69px;
+}
+
+.container {
+  transform: scale(0.9);
+  transform-origin: top center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border: 2px solid #ffffff; /* White Border */
+  width: 630px;
+  background-color: #2e003e; /* Dark Purple Board */
+  margin-right: 69px;
+}
+
+ul {
+  display: grid;
+  place-items: center;
+}
+
+ul p {
+  margin: 5px;
+  width: 75px;
+  height: 75px;
+  border: 2px solid #00ffff; /* Aqua Border */
+  border-radius: 100px;
+  background-color: #ffffff; /* Hot Pink Cell */
+  transition: all 0.3s ease-in-out;
+}
+
+ul:hover {
+  cursor: pointer;
+  background-color: rgba(65, 34, 166, 0.3); /* Aqua Hover Glow */
+}
+
+@media(max-width:700px) {
+  .board {
+    width: 500px;
+  }
+  ul p {
+    width: 55px;
+    height: 55px;
+  }
+}
+
+@media(max-width:520px) {
+  .board {
+    width: 400px;
+  }
+  ul p {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media(max-width:420px) {
+  .board {
+    width: 320px;
+  }
+  ul p {
+    width: 30px;
+    height: 30px;
+  }
+}
